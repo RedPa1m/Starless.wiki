@@ -19,6 +19,4 @@ Carrying a piece of Lapis.
 The item that summons them is called Fiery Star. It's used by right-clicking.
 Recipe for the item (8 Corrupted Lapis around 1 Blaze Powder):
 
-<img width="491" height="275" alt="fiery star" src="https://github.com/user-attachments/assets/8b973019-4f0d-419c-96b7-08f50ccd1f21" />
-
-alex PLEASE update corrupted lapis texture its so overly saturated it burns my being SHUT UP
+<img width="496" height="271" alt="NewCanvas1" src="https://github.com/user-attachments/assets/085dab10-294a-4f36-82e9-40166a5ba63e" />
