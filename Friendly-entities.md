@@ -6,6 +6,12 @@ Can spawn with a certain chance once per day. He can give any player one item as
 
 <img width="440" height="434" alt="wronged" src="https://github.com/user-attachments/assets/2d9386d6-293e-4f48-8167-32ffdfd97fe1" />
 
+## **Citase**
+
+Spawns at specific days once per day. She will approach you and ask you for food. She only takes one item from stack, and doesn't accept stuff like rotten flesh or pufferfish. You can give her modded food as long as it's actually edible in game. She won't fight back if you hit her, but unlike Wronged she will be vocal about disliking it.
+
+<img width="461" height="505" alt="citase" src="https://github.com/user-attachments/assets/a26f96fa-3f8c-483c-8d6b-bd96d65fc1ba" />
+
 ## **Living Fire Servant**
 
 Little fire creatures that behave almost identical to Allays. They won't burn anything and are safe to keep around wood. They are craftable in lategame, but it's planned for player to be able to aquire them earlier.
