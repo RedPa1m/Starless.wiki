@@ -18,3 +18,4 @@
 ### Blocks and Items
 
 * [Blocks](https://github.com/RedPa1m/Starless/wiki/Blocks)
+* [Items](https://github.com/RedPa1m/Starless/wiki/Items)
