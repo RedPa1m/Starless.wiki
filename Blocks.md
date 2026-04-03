@@ -3,9 +3,12 @@ Blocks from the mod.
 ## **Corrupted Lapis Block**
 
 Post-Ender dragon or post-Void block. It's crafted from placing dragon's breath or void fragment in the middle and surrounding it with Lapis blocks.
-It's used to create Corrupted Lapis items. 
+It's used to create Corrupted Lapis item. 
 
 <img width="324" height="183" alt="block" src="https://github.com/user-attachments/assets/0bc3a014-1e88-4140-9f29-7076631e1a54" />
+
+<img width="324" height="181" alt="block5" src="https://github.com/user-attachments/assets/bdc116e6-edd1-44f2-83ab-d78da997c0ed" />
+
 
 Crafting recipe.
 
