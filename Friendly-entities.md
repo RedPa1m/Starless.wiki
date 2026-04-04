@@ -23,6 +23,6 @@ Carrying a piece of Lapis.
 <img width="170" height="184" alt="fireservant2" src="https://github.com/user-attachments/assets/08b33f94-56b1-4e01-8af0-12a0caf7cd00" />
 
 The item that summons them is called Fiery Star. It's used by right-clicking.
-Recipe for the item (8 Corrupted Lapis around 1 Blaze Powder):
+Recipe for the item (8 [Corrupted Lapis](https://github.com/RedPa1m/Starless/wiki/Items#corrupted-lapis) around 1 Blaze Powder):
 
 <img width="496" height="271" alt="NewCanvas1" src="https://github.com/user-attachments/assets/085dab10-294a-4f36-82e9-40166a5ba63e" />
