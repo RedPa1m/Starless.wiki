@@ -3,7 +3,7 @@
 
 ***
 
-### Getting Started (WIP)
+### Getting Started
 * [Getting Started](https://github.com/RedPa1m/Starless/wiki/Getting-started)
 
 
