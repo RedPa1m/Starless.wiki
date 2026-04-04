@@ -2,7 +2,7 @@ Items from the mod.
 
 ## **Corrupted Lapis**
 
-Crafted from Corrupted Lapis Block.
+Crafted from [Corrupted Lapis Block](https://github.com/RedPa1m/Starless/wiki/Blocks#corrupted-lapis-block).
 
 <img width="324" height="181" alt="block5" src="https://github.com/user-attachments/assets/2e9dc5fa-2836-415b-98b1-ef13fad27a48" />
 
