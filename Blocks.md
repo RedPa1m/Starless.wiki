@@ -10,6 +10,6 @@ It's used to create [Corrupted Lapis item.](https://github.com/RedPa1m/Starless/
 <img width="324" height="181" alt="block5" src="https://github.com/user-attachments/assets/bdc116e6-edd1-44f2-83ab-d78da997c0ed" />
 
 
-Vanilla crafting recipe + recipe for Corrupted Lapis item..
+Crafting recipe + recipe for Corrupted Lapis item.
 
 <img width="548" height="519" alt="block2" src="https://github.com/user-attachments/assets/59d607ac-c74d-4d56-8d4b-74db9c823a94" />
