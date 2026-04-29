@@ -16,3 +16,32 @@ Crafted from Blaze Powder surrounded by Corrupted Lapis. Used to summon one [Fir
 
 <img width="326" height="180" alt="item1" src="https://github.com/user-attachments/assets/736dee76-d4b2-4b50-aa50-19cdf946a84c" />
 
+
+## **Obsidian Handle**
+
+Crafted from sticks and obsidian. Used to make Corrutped Dagger (see below)
+
+<img width="320" height="179" alt="obsidian handle" src="https://github.com/user-attachments/assets/50c7fe0e-b525-4427-b607-61782d069180" />
+
+
+## **Corrupted Dagger**
+
+Crafted from Obsidian Handle (see above) and [Corrupted Lapis](https://github.com/RedPa1m/Starless/wiki/Items#corrupted-lapis).
+
+<img width="321" height="180" alt="dagger recipe" src="https://github.com/user-attachments/assets/5e2d6837-bf3b-4ad5-86ee-b547e62686fa" />
+<img width="255" height="176" alt="dagger stats" src="https://github.com/user-attachments/assets/a5f06d9b-2491-472e-9a3d-4c5469cfdfc9" />
+
+Recipe and stats from JEI.
+
+<img width="137" height="119" alt="dagger" src="https://github.com/user-attachments/assets/77541450-e532-4821-aed4-59b89b01fc20" />
+
+In player's hand.
+
+## **Corrupted Bread**
+
+Crafted from Wheat and [Corrupted Lapis](https://github.com/RedPa1m/Starless/wiki/Items#corrupted-lapis). Upon consuming gives Absorption, Strength, Glowing and Night Vision for 20 seconds, as well as Regeneration for 5 seconds.
+
+<img width="319" height="179" alt="bread" src="https://github.com/user-attachments/assets/4d1c2e9a-da1e-4381-a55a-c5821e1a8684" />
+<img width="244" height="123" alt="bread jei" src="https://github.com/user-attachments/assets/e9bf286b-f366-4f12-9794-22f091e5704c" />
+
+Recipe and stats from JEI.
