@@ -6,6 +6,7 @@ Can spawn with a certain chance once per day. He can give any player one item as
 
 <img width="445" height="645" alt="wronged_new" src="https://github.com/user-attachments/assets/7826da58-d11e-49ce-95cd-4498c0911ff6" />
 
+0.2.0 design. Isn't present in 0.1.0 version and prior.
 
 ## **Citase**
 
