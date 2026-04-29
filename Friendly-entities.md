@@ -4,7 +4,8 @@ Friendly entities from the mod.
 
 Can spawn with a certain chance once per day. He can give any player one item as a gift. Keep in mind that he can only give you one item per his spawn, not per player. You can interact with him in chat for the time he's in the world - he will reply to you and provide a little bit of information. Say "hi" to him, ask him if he likes something, inquire him about other entities - see what he responds!
 
-<img width="453" height="638" alt="wronged" src="https://github.com/user-attachments/assets/04751784-9a23-44bf-bf79-7579695ecdde" />
+<img width="445" height="645" alt="wronged_new" src="https://github.com/user-attachments/assets/7826da58-d11e-49ce-95cd-4498c0911ff6" />
+
 
 ## **Citase**
 
