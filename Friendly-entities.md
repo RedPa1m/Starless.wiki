@@ -6,8 +6,6 @@ Can spawn with a certain chance once per day. He can give any player one item as
 
 <img width="445" height="645" alt="wronged_new" src="https://github.com/user-attachments/assets/7826da58-d11e-49ce-95cd-4498c0911ff6" />
 
-0.2.0 design. Isn't present in 0.1.0 version and prior.
-
 ## **Citase**
 
 Spawns at specific days once per day. She will approach you and ask you for food. She only takes one item from stack, and doesn't accept stuff like rotten flesh or pufferfish. You can give her modded food as long as it's actually edible in game. She won't fight back if you hit her, but unlike Wronged she will be vocal about disliking it.
