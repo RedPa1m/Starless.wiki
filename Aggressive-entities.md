@@ -2,7 +2,7 @@ Aggressive entities from the mod.
 
 ## **Observe (aggressive)**
 
-Quite rare to see, though he is almost guaranteed to spawn at a certain type of day. Upon both spawning and despawning he will send a message in chat and have <?> as a nickname. Unlike his neutral form, he has his eyes open in this one.
+Quite rare to see, though he is almost guaranteed to spawn at a certain type of day. Upon both spawning and despawning he will send a message in chat and have <?> as a nickname. Unlike his neutral form, he has his eyes open in this one. Has a variant with fuzzy head.
 
 <img width="300" height="241" alt="angri observe" src="https://github.com/user-attachments/assets/bf488ab9-36d3-4561-a942-ea745d386010" />
 
