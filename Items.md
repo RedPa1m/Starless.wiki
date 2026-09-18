@@ -29,9 +29,8 @@ Crafted from sticks and obsidian. Used to make Corrutped Dagger (see below)
 Crafted from Obsidian Handle (see above) and [Corrupted Lapis](https://github.com/RedPa1m/Starless/wiki/Items#corrupted-lapis).
 
 <img width="321" height="180" alt="dagger recipe" src="https://github.com/user-attachments/assets/5e2d6837-bf3b-4ad5-86ee-b547e62686fa" />
-<img width="255" height="176" alt="dagger stats" src="https://github.com/user-attachments/assets/a5f06d9b-2491-472e-9a3d-4c5469cfdfc9" />
 
-Recipe and stats from JEI.
+Recipe from JEI.
 
 <img width="137" height="119" alt="dagger" src="https://github.com/user-attachments/assets/77541450-e532-4821-aed4-59b89b01fc20" />
 
