@@ -4,7 +4,7 @@ Friendly entities from the mod.
 
 Can spawn with a certain chance once per day. He can give any player one item as a gift. Keep in mind that he can only give you one item per his spawn, not per player. You can interact with him in chat for the time he's in the world - he will reply to you and provide a little bit of information. Say "hi" to him, inquire him about other entities - see what he responds!
 
-<img width="600" height="551" alt="wronged variants" src="https://github.com/user-attachments/assets/01603496-e9f8-4a92-90da-43d4c44cef2e" />
+<img width="328" height="490" alt="wronged night new" src="https://github.com/user-attachments/assets/cbeee685-d302-4618-bb3c-590ff212eda6" />
 
 ## **Citase**
 
@@ -26,3 +26,10 @@ The item that summons them is called Fiery Star. It's used by right-clicking.
 Recipe for the item (8 [Corrupted Lapis](https://github.com/RedPa1m/Starless/wiki/Items#corrupted-lapis) around 1 Blaze Powder):
 
 <img width="496" height="271" alt="NewCanvas1" src="https://github.com/user-attachments/assets/085dab10-294a-4f36-82e9-40166a5ba63e" />
+
+## **Cassiopeia**
+
+Cassie for short. Despite her intimidating look, she's friendly and the worst she can do is grab a steak out of your inventory against your will. She won't hurt the player even if you try to attack her.
+
+<img width="500" height="393" alt="cassie" src="https://github.com/user-attachments/assets/275f432f-01cc-43d0-b3eb-c170635c64af" />
+
