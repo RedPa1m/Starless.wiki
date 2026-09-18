@@ -30,7 +30,9 @@ Crafted from Obsidian Handle (see above) and [Corrupted Lapis](https://github.co
 
 <img width="321" height="180" alt="dagger recipe" src="https://github.com/user-attachments/assets/5e2d6837-bf3b-4ad5-86ee-b547e62686fa" />
 
-Recipe from JEI.
+<img width="305" height="160" alt="dagger new damage" src="https://github.com/user-attachments/assets/9b1a294f-33cb-48ed-aee5-b8fc617bebf6" />
+
+Recipe from JEI and stats.
 
 <img width="137" height="119" alt="dagger" src="https://github.com/user-attachments/assets/77541450-e532-4821-aed4-59b89b01fc20" />
 
